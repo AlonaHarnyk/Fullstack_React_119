@@ -1,0 +1,19 @@
+.name {
+    color: red;
+} 
+
+.email {
+    background-color: yellow;
+}
+
+.card {
+    border: 2px solid grey;
+}
+
+.available {
+    border-color: green;
+}
+
+.taken {
+    border-color: red;
+}
